@@ -3,3 +3,12 @@
 # Git commit convention
 
 # Git branch strategy
+- `main` : 제품으로 출시될 수 있는 브랜치
+- `develop` : 다음 출시 버전을 개발하는 브랜치
+- `feature` : 기능을 개발하는 브랜치
+- `feature` : 기능을 개발하는 브랜치
+- `hotfix` : 출시 버전에서 발생한 버그를 수정 하는 브랜치
+
+![gitflow](https://github.com/dnd-side-project/dnd-9th-3-backend/assets/31242766/72151923-1405-409f-b658-9777895bbb14)
+
+처음에는 master와 develop 브랜치가 존재합니다. develop 브랜치는 master에서부터 시작된 브랜치입니다. develop 브랜치에서는 상시로 버그를 수정한 커밋들이 추가됩니다. 새로운 기능 추가 작업이 있는 경우 develop 브랜치에서 feature 브랜치를 생성합니다. feature 브랜치는 언제나 develop 브랜치에서부터 시작하게 됩니다. 기능 추가 작업이 완료되었다면 feature 브랜치는 develop 브랜치로 merge 됩니다. develop에 이번 버전에 포함되는 모든 기능이 merge 되었다면 QA를 하기 위해 develop 브랜치에서부터 release 브랜치를 생성합니다. QA를 진행하면서 발생한 버그들은 release 브랜치에 수정됩니다. QA를 무사히 통과했다면 release 브랜치를 master와 develop 브랜치로 merge 합니다. 마지막으로 출시된 master 브랜치에서 버전 태그를 추가합니다.

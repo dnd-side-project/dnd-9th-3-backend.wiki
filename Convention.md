@@ -187,7 +187,9 @@ footer (꼬리말)
 ### 커밋 예시
 ```
 Feat: Add signin, signup
+
 회원가입 기능, 로그인 기능 추가
+
 Resolves: #1
 ```
 

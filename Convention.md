@@ -197,7 +197,7 @@ Resolves: #1
 - `main` : 제품으로 출시될 수 있는 브랜치
 - `develop` : 다음 출시 버전을 개발하는 브랜치
 - `feature` : 기능을 개발하는 브랜치
-- `feature` : 기능을 개발하는 브랜치
+- `release` : 이번 출시 버전을 준비하는 브랜치
 - `hotfix` : 출시 버전에서 발생한 버그를 수정 하는 브랜치
 
 ![gitflow](https://github.com/dnd-side-project/dnd-9th-3-backend/assets/31242766/72151923-1405-409f-b658-9777895bbb14)

@@ -6,4 +6,6 @@
 [ERD 바로가기](https://github.com/dnd-side-project/dnd-9th-3-backend/wiki/1.-ERD-(DB-%EC%84%A4%EA%B3%84))
 ## Architecture
 [Architecture 바로가기](https://github.com/dnd-side-project/dnd-9th-3-backend/wiki/Architecture)
+## Convention
+[Convention 바로가기](https://github.com/dnd-side-project/dnd-9th-3-backend/wiki/4.-Convention)
 ## Issue

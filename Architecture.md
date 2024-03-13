@@ -1,3 +1,3 @@
-# Architecture
+## Infra Architecture
 
-# Stack
+## Software Architecture

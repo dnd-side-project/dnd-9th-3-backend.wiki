@@ -9,3 +9,4 @@
 ## Convention
 [Convention 바로가기](https://github.com/dnd-side-project/dnd-9th-3-backend/wiki/4.-Convention)
 ## Issue
+[Issue 바로가기](https://github.com/dnd-side-project/dnd-9th-3-backend/wiki/5.-Issue)
